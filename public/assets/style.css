@@ -339,3 +339,39 @@ ul { list-style: none; margin: 0; padding: 0; }
 @media (max-width: 860px) {
   .carte-zone-intervention-orion-protect iframe { height: 360px; }
 }
+
+/* Avis Google : badge du haut de page et carrousel */
+.avis-google-badge { display: inline-flex; align-items: center; gap: 10px; margin-top: 32px; padding: 10px 18px; border: 1px solid var(--line); border-radius: 999px; color: var(--text); font-size: 14px; text-decoration: none; transition: border-color .2s; }
+.avis-google-badge:hover { border-color: var(--cyan); }
+.avis-google-badge > span { line-height: 1; }
+.avis-google-badge .avis-note { font-family: var(--display); font-stretch: 112%; font-weight: 800; font-size: 16px; }
+.avis-badge-etoiles, .avis-etoiles { color: #fbbc04; letter-spacing: 2px; }
+.avis-google-badge .avis-nb { color: var(--muted); }
+.g-logo { flex: none; vertical-align: middle; }
+.avis-clients-ppf-covering-orion-protect { border-top: 1px solid var(--line); padding: 90px 0 100px; }
+.avis-head { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 48px; }
+.avis-nav { display: flex; gap: 12px; }
+.avis-nav button { width: 48px; height: 48px; border: 1px solid var(--line); background: transparent; color: var(--text); font-size: 20px; cursor: pointer; border-radius: 3px; transition: border-color .2s, color .2s; }
+.avis-nav button:hover { border-color: var(--cyan); color: var(--cyan); }
+.avis-track { list-style: none; margin: 0; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 48px) / 3); gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.avis-track::-webkit-scrollbar { display: none; }
+.avis-track:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; }
+.avis-card { scroll-snap-align: start; display: flex; flex-direction: column; gap: 18px; background: #121417; border: 1px solid var(--line); border-radius: 4px; padding: 28px 26px; }
+.avis-card blockquote { margin: 0; }
+.avis-card blockquote p { color: var(--muted); font-weight: 300; font-size: 16px; line-height: 1.75; display: -webkit-box; -webkit-line-clamp: 7; -webkit-box-orient: vertical; overflow: hidden; }
+.avis-auteur { margin-top: auto; display: flex; flex-direction: column; gap: 6px; }
+.avis-auteur strong { font-family: var(--display); font-stretch: 112%; font-weight: 700; font-size: 17px; }
+.avis-auteur span { display: inline-flex; align-items: center; gap: 8px; color: var(--faint); font-size: 13px; }
+.avis-auteur .g-logo { width: 14px; height: 14px; }
+.avis-more { margin-top: 40px; }
+@media (max-width: 1100px) {
+  .avis-track { grid-auto-columns: calc((100% - 24px) / 2); }
+}
+@media (max-width: 860px) {
+  .avis-clients-ppf-covering-orion-protect { padding: 60px 0 64px; }
+  .avis-head { margin-bottom: 28px; }
+  .avis-nav { display: none; }
+  .avis-track { grid-auto-columns: 86%; gap: 16px; }
+  .avis-google-badge { margin-top: 24px; }
+}
+

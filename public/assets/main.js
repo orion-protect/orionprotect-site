@@ -110,3 +110,21 @@ var WEB3FORMS_KEY = "105fc717-8729-4640-b6b1-6714f2c6be9d";
     f.addEventListener("input", function () { f.closest(".field").classList.remove("err"); });
   });
 })();
+
+/* Carrousel des avis Google */
+(function () {
+  "use strict";
+  var track = document.querySelector(".avis-track");
+  if (!track) return;
+  var step = function (dir) {
+    var card = track.querySelector(".avis-card");
+    var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+    var w = card ? card.getBoundingClientRect().width + gap : track.clientWidth;
+    track.scrollBy({ left: dir * w, behavior: "smooth" });
+  };
+  var prev = document.querySelector(".avis-prev");
+  var next = document.querySelector(".avis-next");
+  if (prev) prev.addEventListener("click", function () { step(-1); });
+  if (next) next.addEventListener("click", function () { step(1); });
+})();
+
