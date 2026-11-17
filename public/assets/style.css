@@ -398,3 +398,6 @@ ul { list-style: none; margin: 0; padding: 0; }
   .tarifs-table td { font-size: 16px; }
   .tarifs-cta .btn { width: 100%; }
 }
+
+/* Bloc de service sans photo (pages produits) */
+.service.sans-photo { grid-template-columns: minmax(0, 644px); }
