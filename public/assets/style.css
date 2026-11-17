@@ -377,3 +377,24 @@ ul { list-style: none; margin: 0; padding: 0; }
   .avis-google-badge { margin-top: 24px; }
 }
 
+
+/* Tarifs indicatifs (pages produits) */
+.tarifs-orion-protect { border-top: 1px solid var(--line); padding: 90px 0 100px; }
+.tarifs-intro { color: var(--muted); font-weight: 300; font-size: 16px; line-height: 1.75; margin-top: 24px; max-width: 640px; }
+.tarifs-table { width: 100%; border-collapse: collapse; margin-top: 48px; }
+.tarifs-table thead th { font-family: var(--display); font-stretch: 112%; font-weight: 400; font-size: 12px; letter-spacing: .15em; text-transform: uppercase; color: var(--cyan); text-align: left; padding: 0 0 16px; border-bottom: 1px solid var(--line); }
+.tarifs-table thead th:last-child, .tarifs-table td { text-align: right; }
+.tarifs-table tbody th, .tarifs-table td { padding: 22px 0; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.tarifs-table tbody th { text-align: left; font-family: var(--display); font-stretch: 108%; font-weight: 700; font-size: 18px; line-height: 1.4; padding-right: 24px; }
+.tarifs-table tbody th span { display: block; margin-top: 6px; font-family: var(--body); font-stretch: 100%; font-weight: 300; font-size: 15px; color: var(--muted); }
+.tarifs-table td { font-family: var(--display); font-stretch: 112%; font-weight: 700; font-size: 20px; white-space: nowrap; }
+.tarifs-note { color: var(--faint); font-size: 14px; font-weight: 300; line-height: 1.7; margin-top: 24px; max-width: 760px; }
+.tarifs-cta { margin-top: 40px; }
+@media (max-width: 860px) {
+  .tarifs-orion-protect { padding: 60px 0 64px; }
+  .tarifs-table { margin-top: 32px; }
+  .tarifs-table tbody th { font-size: 16px; padding-right: 16px; }
+  .tarifs-table tbody th span { font-size: 14px; }
+  .tarifs-table td { font-size: 16px; }
+  .tarifs-cta .btn { width: 100%; }
+}
