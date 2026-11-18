@@ -6,6 +6,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://orionprotect.fr/a-propos</loc>
+    <lastmod>2026-11-09</lastmod>
+    <priority>0.2</priority>
+  </url>
+  <url>
     <loc>https://orionprotect.fr/mentions-legales</loc>
     <lastmod>2026-11-09</lastmod>
     <priority>0.2</priority>
