@@ -426,3 +426,17 @@ ul { list-style: none; margin: 0; padding: 0; }
 .apropos-page .h2 { font-size: clamp(34px, 4.4vw, 62px); }
 .apropos-cta { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 40px; }
 @media (max-width: 860px) { .apropos-page { padding: 40px 0 64px; } .apropos-cta .btn { flex: 1 1 auto; } }
+
+/* ---------- Zones d’intervention (maillage pages locales) ---------- */
+.zones-ppf-orion-protect { border-top: 1px solid var(--line); padding: 80px 0; }
+.zones-ppf-orion-protect .h2 { margin: 18px 0 24px; }
+.zones-intro { color: var(--muted); font-weight: 300; font-size: 17px; line-height: 1.85; max-width: 780px; margin-bottom: 32px; }
+.zones-intro a { color: var(--text); text-decoration: underline; text-decoration-color: var(--cyan); text-underline-offset: 4px; }
+.zones-intro a:hover { color: var(--cyan); }
+.zones-list a, .zones-list span { text-decoration: none; font-family: var(--display); font-stretch: 108%; font-weight: 600; color: var(--text); transition: color .2s; }
+.zones-list a:hover { color: var(--cyan); }
+.zones-list span[aria-current] { color: var(--cyan); }
+@media (max-width: 860px) {
+  .zones-ppf-orion-protect { padding: 56px 0; }
+  .zones-intro { font-size: 16px; }
+}
