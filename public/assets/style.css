@@ -440,3 +440,19 @@ ul { list-style: none; margin: 0; padding: 0; }
   .zones-ppf-orion-protect { padding: 56px 0; }
   .zones-intro { font-size: 16px; }
 }
+
+/* ---------- Pages du menu (services, réalisations, contact) ---------- */
+.nav a[aria-current="page"] { color: var(--cyan); }
+.entete-page-orion-protect { padding: 64px 0 8px; }
+.entete-page-orion-protect p.lead { font-size: 19px; line-height: 1.9; max-width: 760px; color: var(--muted); margin-top: 18px; }
+.entete-page-orion-protect + section { border-top: 0; }
+.entete-page-orion-protect .avis-google-badge { margin-top: 28px; }
+.appel-devis-orion-protect { border-top: 1px solid var(--line); padding: 72px 0; }
+.appel-devis-in { display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; flex-wrap: wrap; }
+.appel-devis-in p { color: var(--muted); font-size: 18px; margin-top: 12px; }
+@media (max-width: 860px) {
+  .entete-page-orion-protect { padding: 36px 0 0; }
+  .entete-page-orion-protect p.lead { font-size: 16px; line-height: 1.8; }
+  .appel-devis-orion-protect { padding: 52px 0; }
+  .appel-devis-in .btn { width: 100%; }
+}
