@@ -27,13 +27,13 @@ VILLES = [
  # ---------------------------------------------------------------- Chelles
  {"ville": "Chelles", "slug": "ppf-chelles", "dep": "Seine-et-Marne", "cp": "77500",
   "title": "PPF Chelles – Pose de film de protection carrosserie | Orion Protect",
-  "meta_desc": "Pose de PPF à Chelles (77500) : film de protection carrosserie face avant ou intégral, par un installateur basé à Chelles. Prix indicatifs et devis PPF gratuit sous 24 h.",
+  "meta_desc": "Pose de PPF à Chelles (77500) : film de protection carrosserie face avant ou intégral, par un installateur basé à Claye-Souilly, à quelques minutes de Chelles. Prix indicatifs et devis PPF gratuit sous 24 h.",
   "slogan": "Le PPF, posé à Chelles",
-  "lead": "Orion Protect est basé à Chelles. Nous posons des films de protection carrosserie transparents et auto-cicatrisants pour protéger la peinture de votre voiture contre les gravillons, les rayures et les projections.",
+  "lead": "Orion Protect est basé à Claye-Souilly, à quelques minutes de Chelles. Nous posons des films de protection carrosserie transparents et auto-cicatrisants pour protéger la peinture de votre voiture contre les gravillons, les rayures et les projections.",
   "hero_img": "ppf",
   "chips": ["PPF face avant", "PPF intégral", "Zones exposées"],
   "a1": {"img": "mclaren", "h3": "PPF face avant ou PPF intégral à Chelles",
-         "desc": "Basés à Chelles, nous sommes à quelques minutes de chez vous pour définir ensemble la protection adaptée : un PPF face avant pour les zones qui prennent les gravillons, ou un PPF intégral pour couvrir toute la peinture de votre voiture."},
+         "desc": "Basés à Claye-Souilly, nous sommes à quelques minutes de Chelles pour définir ensemble la protection adaptée : un PPF face avant pour les zones qui prennent les gravillons, ou un PPF intégral pour couvrir toute la peinture de votre voiture."},
   "a2": {"img": "supra", "h3": "Un installateur PPF de proximité",
          "desc": "Chaque pièce est préparée puis recouverte d’un film découpé sur mesure. Le PPF brillant reste quasiment invisible, le PPF mat ou satiné change le rendu tout en protégeant la peinture d’origine."},
   "tarifs_intro": "Prix indicatifs d’une pose de PPF à Chelles selon la surface protégée. Votre devis PPF à Chelles est gratuit et vous est envoyé sous 24 heures.",
@@ -42,7 +42,7 @@ VILLES = [
   "faq": [
    ["Quel est le prix d’un PPF à Chelles ?", "À titre indicatif, comptez de 1 200 à 2 000 € pour un PPF face avant et de 3 500 à 6 500 € pour un PPF intégral, en finition brillante, mate ou satinée. Le prix exact dépend du gabarit du véhicule et du film choisi."],
    ["Comment obtenir un devis PPF à Chelles ?", "Remplissez le formulaire de devis de cette page ou appelez le 06 76 16 88 91. Nous vous répondons avec un devis gratuit et détaillé sous 24 heures."],
-   ["Pourquoi choisir un installateur PPF basé à Chelles ?", "La proximité facilite les échanges avant la pose et le suivi après. Pour les habitants de Chelles, Orion Protect est à quelques minutes, et nous restons disponibles après l’installation pour contrôler la tenue du film."],
+   ["Pourquoi choisir un installateur PPF proche de Chelles ?", "La proximité facilite les échanges avant la pose et le suivi après. Basé à Claye-Souilly, Orion Protect est à quelques minutes de Chelles, et nous restons disponibles après l’installation pour contrôler la tenue du film."],
    ["PPF face avant ou PPF intégral : que choisir ?", "Le PPF face avant protège les pièces les plus exposées aux gravillons : pare-chocs, capot, ailes et rétroviseurs. Le PPF intégral couvre toutes les pièces peintes, pour une voiture neuve, une sportive ou un véhicule que vous souhaitez garder intact."],
    ["Combien de temps dure un film de protection carrosserie ?", "Un film PPF de qualité dure en moyenne de 5 à 10 ans selon le film, l’exposition au soleil et l’entretien. Les films premium sont garantis par leurs fabricants contre le jaunissement, les fissures et le décollement."]]},
  # ---------------------------------------------------------------- Gagny
@@ -107,7 +107,7 @@ VILLES = [
    ["Faut-il poser le PPF dès l’achat de la voiture ?", "C’est le moment idéal : la peinture est encore intacte et le film la protège avant les premiers gravillons. Un PPF peut aussi être posé plus tard, sur une peinture en bon état."],
    ["Le PPF est-il utile pour une voiture en LOA ou en LLD ?", "Oui. Il limite les éclats et les rayures qui peuvent être facturés lors de la restitution du véhicule. Le film se retire ensuite sans abîmer la peinture d’origine."],
    ["Quelle est la durée de vie d’un PPF ?", "En moyenne de 5 à 10 ans selon le film, l’exposition au soleil et l’entretien. Les films premium sont garantis par leurs fabricants contre le jaunissement et le décollement."],
-   ["Vous intervenez à Vaires-sur-Marne ?", "Oui, Vaires-sur-Marne est voisine de Chelles, où est basé Orion Protect. Nous intervenons dans toute la Seine-et-Marne et pouvons nous déplacer directement sur place, selon le projet."]]},
+   ["Vous intervenez à Vaires-sur-Marne ?", "Oui, Vaires-sur-Marne est toute proche de Claye-Souilly, où est basé Orion Protect. Nous intervenons dans toute la Seine-et-Marne et pouvons nous déplacer directement sur place, selon le projet."]]},
  # ---------------------------------------------------------------- Champs-sur-Marne
  {"ville": "Champs-sur-Marne", "slug": "ppf-champs-sur-marne", "dep": "Seine-et-Marne", "cp": "77420",
   "title": "PPF Champs-sur-Marne – Film de protection carrosserie | Orion Protect",
@@ -167,7 +167,7 @@ def build(v):
      "zones": {
       "h2": f"PPF en {deps[0]} et en {deps[1]}",
       "intro": ((f'Installateur PPF à {V}, Orion Protect intervient aussi dans les villes voisines : {links}. ' if V == "Chelles" else
-                 f'Installateur PPF à {V}, Orion Protect est basé à Chelles et intervient aussi dans les villes voisines : {links}. ') +
+                 f'Installateur PPF à {V}, Orion Protect est basé à Claye-Souilly et intervient aussi dans les villes voisines : {links}. ') +
                 f'Pour la protection peinture voiture à {V}, nous vous conseillons le film et la finition adaptés à votre véhicule et à son usage. '
                 f'Nous réalisons aussi le <a href="/#services-covering-ppf-marquage-orion-protect">covering et le marquage publicitaire</a> de véhicules partout en Île-de-France. '
                 f'<a href="/a-propos">Découvrez qui nous sommes</a>.'),
