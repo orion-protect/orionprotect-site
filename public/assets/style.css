@@ -456,3 +456,10 @@ ul { list-style: none; margin: 0; padding: 0; }
   .appel-devis-orion-protect { padding: 52px 0; }
   .appel-devis-in .btn { width: 100%; }
 }
+
+/* ---------- Photos du véhicule via WhatsApp (formulaire de devis) ---------- */
+.photos-whatsapp { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line); }
+.photos-whatsapp p { font-size: 14px; font-weight: 300; color: var(--muted); margin-bottom: 14px; }
+.btn-whatsapp { gap: 10px; background: transparent; color: #25d366; border-color: #25d366; }
+.btn-whatsapp:hover { background: rgba(37, 211, 102, .12); }
+@media (max-width: 860px) { .btn-whatsapp { width: 100%; } }
